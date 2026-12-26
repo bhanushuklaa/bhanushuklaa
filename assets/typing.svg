@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Security Tools | Automation | Open Source">
-<title>Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Security Tools | Automation | Open Source</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Embedded Firmware | Drone Cameras | Open Source">
+<title>Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Embedded Firmware | Drone Cameras | Open Source</title>
 <style>
 text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
@@ -47,12 +47,12 @@ text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6E
 #r4 { transform-origin: 242.1px 0; animation: c4 24s linear infinite }
 #k4 { animation: k4 24s linear infinite }
 #g4 { opacity: 0; animation: v4 24s step-end infinite }
-@keyframes c5 { 0%, 83.333% { transform: scaleX(0); animation-timing-function: steps(41) }
- 90.417% { transform: scaleX(1) } 96.667% { transform: scaleX(1); animation-timing-function: steps(41) } 99.583%, 100% { transform: scaleX(0) } }
-@keyframes k5 { 0%, 83.333% { transform: none; animation-timing-function: steps(41) }
- 90.417% { transform: translateX(516.6px) } 96.667% { transform: translateX(516.6px); animation-timing-function: steps(41) } 99.583%, 100% { transform: none } }
+@keyframes c5 { 0%, 83.333% { transform: scaleX(0); animation-timing-function: steps(47) }
+ 90.417% { transform: scaleX(1) } 96.667% { transform: scaleX(1); animation-timing-function: steps(47) } 99.583%, 100% { transform: scaleX(0) } }
+@keyframes k5 { 0%, 83.333% { transform: none; animation-timing-function: steps(47) }
+ 90.417% { transform: translateX(592.2px) } 96.667% { transform: translateX(592.2px); animation-timing-function: steps(47) } 99.583%, 100% { transform: none } }
 @keyframes v5 { 0% { opacity: 0 } 83.333% { opacity: 1 } 100.0%, 100% { opacity: 0 } }
-#r5 { transform-origin: 191.7px 0; animation: c5 24s linear infinite }
+#r5 { transform-origin: 153.9px 0; animation: c5 24s linear infinite }
 #k5 { animation: k5 24s linear infinite }
 #g5 { opacity: 0; animation: v5 24s step-end infinite }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
@@ -68,7 +68,7 @@ text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6E
 <g id="g3"><g clip-path="url(#p3)"><text class="mono" x="109.8" y="35" font-size="21" font-weight="600" textLength="680.4" style="fill:#58A6FF">Geospatial Intelligence | Data Processing | Automation</text></g>
 <rect id="k3" x="112.8" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p4"><rect id="r4" x="242.1" y="8" width="415.8" height="40"/></clipPath>
 <g id="g4"><g clip-path="url(#p4)"><text class="mono" x="242.1" y="35" font-size="21" font-weight="600" textLength="415.8" style="fill:#58A6FF">AWS Cloud | CI/CD | Scalable APIs</text></g>
-<rect id="k4" x="245.1" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p5"><rect id="r5" x="191.7" y="8" width="516.6" height="40"/></clipPath>
-<g id="g5"><g clip-path="url(#p5)"><text class="mono" x="191.7" y="35" font-size="21" font-weight="600" textLength="516.6" style="fill:#58A6FF">Security Tools | Automation | Open Source</text></g>
-<rect id="k5" x="194.7" y="15" width="2" height="26" fill="#E6EDF3"/></g>
+<rect id="k4" x="245.1" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p5"><rect id="r5" x="153.9" y="8" width="592.2" height="40"/></clipPath>
+<g id="g5"><g clip-path="url(#p5)"><text class="mono" x="153.9" y="35" font-size="21" font-weight="600" textLength="592.2" style="fill:#58A6FF">Embedded Firmware | Drone Cameras | Open Source</text></g>
+<rect id="k5" x="156.9" y="15" width="2" height="26" fill="#E6EDF3"/></g>
 </svg>

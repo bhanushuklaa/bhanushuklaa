@@ -16,6 +16,7 @@ text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6E
 .scan { transform: translate(135px, 30px); animation: scan 10s linear infinite }
 @keyframes scan { 0% { transform: translate(30px, 30px) } 50% { transform: translate(247px, 30px) } 100% { transform: translate(30px, 30px) } }
 .stage { stroke-dasharray: 100 100 }
+.hover { animation: hover 2.4s ease-in-out infinite alternate } @keyframes hover { from { transform: translateY(-2px) } to { transform: translateY(3px) } }
 .s0 { animation: s0 7s linear infinite } .d0 { animation: d0 7s linear infinite }
 @keyframes s0 { 0%, 4% { stroke-dasharray: 0 100; opacity: 1 } 22%, 92% { stroke-dasharray: 100 100; opacity: 1 } 98%, 100% { stroke-dasharray: 100 100; opacity: 0 } }
 @keyframes d0 { 0%, 22% { opacity: 0 } 25%, 92% { opacity: 1 } 98%, 100% { opacity: 0 } }

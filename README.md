@@ -6,7 +6,7 @@
 
 <img src="./assets/header.svg" width="100%" alt="Bhanu Pratap Shukla: Backend Developer, AI, Computer Vision, Spatial Computing"/>
 
-<img src="./assets/typing.svg" width="100%" alt="Backend, RAG and LLM systems, computer vision, geospatial, AWS and security tools"/>
+<img src="./assets/typing.svg" width="100%" alt="Backend, RAG and LLM systems, computer vision, geospatial, AWS and drone camera firmware"/>
 
 ### `Backend Engineering` • `Artificial Intelligence` • `Geospatial Technology`
 
@@ -28,10 +28,12 @@ name: Bhanu Pratap Shukla
 role:
   - Backend Developer
   - Python Developer
-  - AI and RAG Developer 
+  - AI and RAG Developer
+  - Embedded Firmware Developer (Drone Cameras)
   - Geospatial Intelligence and Spatial Computing Enthusiast
 
 current_focus:
+  - Embedded firmware for drone cameras
   - FastAPI and scalable backend systems
   - Retrieval-Augmented Generation
   - Local Large Language Models
@@ -49,15 +51,25 @@ mission:
 
 ## About
 
-- Currently building applications using **FastAPI**, **Python**, **RAG**, and **LLMs**
+- Currently working on **embedded firmware** for **drone cameras**
+- Building applications using **FastAPI**, **Python**, **RAG**, and **LLMs**
 - Working with **local AI models**, document intelligence, embeddings, and semantic search
 - Developing solutions for **spatial analytics**, **location-aware imagery**, and **visual data processing**
 - Using **OpenCV** for image processing, detection, classification, and automation
 - Deploying backend services using **AWS Lambda**, **S3**, **EC2**, **IAM**, **API Gateway**, and **CloudFront**
 - Building asynchronous APIs, automation pipelines, and scalable processing systems
-- Exploring vulnerability assessment using **Nmap**, **OpenVAS**, and security automation
 - Open to collaborating on **AI, backend, geospatial, and open-source projects**
 - Motto: **Go beyond limitations and engineer solutions that create real impact**
+
+---
+
+## Currently Working On
+
+<div align="center">
+
+<img src="./assets/current-work.svg" width="100%" alt="Drone camera firmware: embedded firmware, drone camera systems, camera and sensor integration, image capture pipelines"/>
+
+</div>
 
 ---
 
@@ -106,16 +118,6 @@ mission:
 <div align="center">
 
 <img src="./assets/stack-cloud.svg" width="100%" alt="AWS Lambda, S3, EC2, API Gateway, CloudFront, IAM, Docker, GitHub Actions, Git, Linux, Nginx, PostgreSQL, MySQL, SQLite, MongoDB"/>
-
-</div>
-
----
-
-## Security
-
-<div align="center">
-
-<img src="./assets/stack-security.svg" width="100%" alt="Nmap, OpenVAS, Vulnerability Scanning, Security Automation, API Security"/>
 
 </div>
 
