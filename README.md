@@ -52,12 +52,12 @@ mission:
 ## About
 
 - Currently working on **embedded firmware** for **drone cameras**
-- Building applications using **FastAPI**, **Python**, **RAG**, and **LLMs**
-- Working with **local AI models**, document intelligence, embeddings, and semantic search
-- Developing solutions for **spatial analytics**, **location-aware imagery**, and **visual data processing**
-- Using **OpenCV** for image processing, detection, classification, and automation
-- Deploying backend services using **AWS Lambda**, **S3**, **EC2**, **IAM**, **API Gateway**, and **CloudFront**
-- Building asynchronous APIs, automation pipelines, and scalable processing systems
+- Built applications using **FastAPI**, **Python**, **RAG**, and **LLMs**
+- Worked with **local AI models**, document intelligence, embeddings, and semantic search
+- Developed solutions for **spatial analytics**, **location-aware imagery**, and **visual data processing**
+- Used **OpenCV** for image processing, detection, classification, and automation
+- Deployed backend services using **AWS Lambda**, **S3**, **EC2**, **IAM**, **API Gateway**, and **CloudFront**
+- Built asynchronous APIs, automation pipelines, and scalable processing systems
 - Open to collaborating on **AI, backend, geospatial, and open-source projects**
 - Motto: **Go beyond limitations and engineer solutions that create real impact**
 
