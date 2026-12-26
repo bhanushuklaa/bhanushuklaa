@@ -125,10 +125,10 @@ mission:
 
 <div align="center">
 
-<img src="./assets/domain-ai.svg" width="49%" alt="AI and intelligent systems"/>
-<img src="./assets/domain-spatial.svg" width="49%" alt="Spatial data and visual intelligence"/>
-<img src="./assets/domain-backend.svg" width="49%" alt="Backend engineering"/>
-<img src="./assets/domain-cloud.svg" width="49%" alt="Cloud and DevOps"/>
+<img src="./assets/domain-ai.svg" width="100%" alt="AI and intelligent systems"/>
+<img src="./assets/domain-spatial.svg" width="100%" alt="Spatial data and visual intelligence"/>
+<img src="./assets/domain-backend.svg" width="100%" alt="Backend engineering"/>
+<img src="./assets/domain-cloud.svg" width="100%" alt="Cloud and DevOps"/>
 
 </div>
 
@@ -161,7 +161,7 @@ mission:
 
 <div align="center">
 
-<a href="https://github.com/bhanushuklaa?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="RAG Reporting, 3D Mapping, Drone Systems, AWS Backends"/></a>
+<a href="https://github.com/bhanushuklaa?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="RAG Reporting, 3D Mapping, Drone Systems, Embedded Firmware for drone cameras, AWS Backends"/></a>
 
 </div>
 
