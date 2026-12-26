@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="278" viewBox="0 0 440 278" role="img" aria-label="Cloud &amp; DevOps: AWS Lambda, Amazon S3, EC2 deployment, API Gateway, CloudFront, Docker, GitHub Actions CI/CD">
+<title>Cloud &amp; DevOps: AWS Lambda, Amazon S3, EC2 deployment, API Gateway, CloudFront, Docker, GitHub Actions CI/CD</title>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF006E"/></linearGradient></defs>
+<style>
+text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
+.muted { fill: #9DA7B3 }
+.in { animation: in .7s ease-out both }
+.edge { stroke-dasharray: 22 28; animation: edge 9s linear infinite }
+@keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+@keyframes edge { to { stroke-dashoffset: -100 } }
+.rule { transform-origin: 24px 0; animation: rule 1s ease-out both } @keyframes rule { from { transform: scaleX(0) } }
+.tick { transform-box: fill-box; transform-origin: center; animation: tick 2.8s ease-in-out infinite } @keyframes tick { 0%, 40%, 100% { transform: none } 20% { transform: rotate(90deg) scale(1.5) } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect x="1" y="1" width="438" height="276" rx="14" fill="#0D1117" stroke="#30363D"/><rect class="edge" x="1" y="1" width="438" height="276" rx="14" fill="none" stroke="url(#accent)" stroke-width="2" pathLength="100"/>
+<text x="24" y="40" class="" font-size="19" font-weight="700" text-anchor="start" >Cloud &amp; DevOps</text><rect class="rule" x="24" y="54" width="392" height="2" fill="#FF9900"/><g class="in" style="animation-delay:0.20s"><rect class="tick" x="26" y="75" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:0.00s"/><text x="46" y="84" class="" font-size="15" font-weight="400" text-anchor="start" >AWS Lambda</text></g><g class="in" style="animation-delay:0.30s"><rect class="tick" x="26" y="103" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:0.40s"/><text x="46" y="112" class="" font-size="15" font-weight="400" text-anchor="start" >Amazon S3</text></g><g class="in" style="animation-delay:0.40s"><rect class="tick" x="26" y="131" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:0.80s"/><text x="46" y="140" class="" font-size="15" font-weight="400" text-anchor="start" >EC2 deployment</text></g><g class="in" style="animation-delay:0.50s"><rect class="tick" x="26" y="159" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:1.20s"/><text x="46" y="168" class="" font-size="15" font-weight="400" text-anchor="start" >API Gateway</text></g><g class="in" style="animation-delay:0.60s"><rect class="tick" x="26" y="187" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:1.60s"/><text x="46" y="196" class="" font-size="15" font-weight="400" text-anchor="start" >CloudFront</text></g><g class="in" style="animation-delay:0.70s"><rect class="tick" x="26" y="215" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:2.00s"/><text x="46" y="224" class="" font-size="15" font-weight="400" text-anchor="start" >Docker</text></g><g class="in" style="animation-delay:0.80s"><rect class="tick" x="26" y="243" width="8" height="8" rx="2" fill="#FF9900" style="animation-delay:2.40s"/><text x="46" y="252" class="" font-size="15" font-weight="400" text-anchor="start" >GitHub Actions CI/CD</text></g>
+</svg>

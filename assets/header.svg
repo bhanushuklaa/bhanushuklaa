@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Bhanu Pratap Shukla: Backend Developer, AI, Computer Vision, Spatial Computing">
+<title>Bhanu Pratap Shukla: Backend Developer, AI, Computer Vision, Spatial Computing</title>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF006E"/></linearGradient></defs>
+<style>
+text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
+.muted { fill: #9DA7B3 }
+.in { animation: in .7s ease-out both }
+.edge { stroke-dasharray: 22 28; animation: edge 9s linear infinite }
+@keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+@keyframes edge { to { stroke-dashoffset: -100 } }
+
+.w1 { animation: slide1 9s linear infinite } .w2 { animation: slide2 14s linear infinite }
+.w3 { animation: slide1 19s linear infinite reverse }
+@keyframes slide1 { to { transform: translateX(-450px) } }
+@keyframes slide2 { to { transform: translateX(-900px) } }
+.dot { animation: twinkle 4s ease-in-out infinite }
+@keyframes twinkle { 50% { opacity: .15; transform: translateY(-7px) } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+
+<defs>
+<clipPath id="round"><rect width="900" height="240" rx="16"/></clipPath>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" x2="900" y1="0" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#00E5FF"/><stop offset=".65" stop-color="#B69CFF"/><stop offset="1" stop-color="#fff"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0" to="900" dur="7s" repeatCount="indefinite"/></linearGradient>
+</defs><g clip-path="url(#round)"><rect width="900" height="240" fill="#0D1117"/><circle class="dot" cx="10" cy="14" r="1.0" fill="#00E5FF" style="animation-delay:0.00s"/><circle class="dot" cx="147" cy="75" r="1.6" fill="#8B5CF6" style="animation-delay:3.63s"/><circle class="dot" cx="284" cy="136" r="2.2" fill="#FF006E" style="animation-delay:3.26s"/><circle class="dot" cx="421" cy="47" r="1.0" fill="#00E5FF" style="animation-delay:2.89s"/><circle class="dot" cx="558" cy="108" r="1.6" fill="#8B5CF6" style="animation-delay:2.52s"/><circle class="dot" cx="695" cy="19" r="2.2" fill="#FF006E" style="animation-delay:2.15s"/><circle class="dot" cx="832" cy="80" r="1.0" fill="#00E5FF" style="animation-delay:1.78s"/><circle class="dot" cx="89" cy="141" r="1.6" fill="#8B5CF6" style="animation-delay:1.41s"/><circle class="dot" cx="226" cy="52" r="2.2" fill="#FF006E" style="animation-delay:1.04s"/><circle class="dot" cx="363" cy="113" r="1.0" fill="#00E5FF" style="animation-delay:0.67s"/><circle class="dot" cx="500" cy="24" r="1.6" fill="#8B5CF6" style="animation-delay:0.30s"/><circle class="dot" cx="637" cy="85" r="2.2" fill="#FF006E" style="animation-delay:3.93s"/><circle class="dot" cx="774" cy="146" r="1.0" fill="#00E5FF" style="animation-delay:3.56s"/><circle class="dot" cx="31" cy="57" r="1.6" fill="#8B5CF6" style="animation-delay:3.19s"/><circle class="dot" cx="168" cy="118" r="2.2" fill="#FF006E" style="animation-delay:2.82s"/><circle class="dot" cx="305" cy="29" r="1.0" fill="#00E5FF" style="animation-delay:2.45s"/><circle class="dot" cx="442" cy="90" r="1.6" fill="#8B5CF6" style="animation-delay:2.08s"/><circle class="dot" cx="579" cy="151" r="2.2" fill="#FF006E" style="animation-delay:1.71s"/><circle class="dot" cx="716" cy="62" r="1.0" fill="#00E5FF" style="animation-delay:1.34s"/><circle class="dot" cx="853" cy="123" r="1.6" fill="#8B5CF6" style="animation-delay:0.97s"/><circle class="dot" cx="110" cy="34" r="2.2" fill="#FF006E" style="animation-delay:0.60s"/><circle class="dot" cx="247" cy="95" r="1.0" fill="#00E5FF" style="animation-delay:0.23s"/><circle class="dot" cx="384" cy="156" r="1.6" fill="#8B5CF6" style="animation-delay:3.86s"/><circle class="dot" cx="521" cy="67" r="2.2" fill="#FF006E" style="animation-delay:3.49s"/><circle class="dot" cx="658" cy="128" r="1.0" fill="#00E5FF" style="animation-delay:3.12s"/><circle class="dot" cx="795" cy="39" r="1.6" fill="#8B5CF6" style="animation-delay:2.75s"/><circle class="dot" cx="52" cy="100" r="2.2" fill="#FF006E" style="animation-delay:2.38s"/><circle class="dot" cx="189" cy="161" r="1.0" fill="#00E5FF" style="animation-delay:2.01s"/><circle class="dot" cx="326" cy="72" r="1.6" fill="#8B5CF6" style="animation-delay:1.64s"/><circle class="dot" cx="463" cy="133" r="2.2" fill="#FF006E" style="animation-delay:1.27s"/><circle class="dot" cx="600" cy="44" r="1.0" fill="#00E5FF" style="animation-delay:0.90s"/><circle class="dot" cx="737" cy="105" r="1.6" fill="#8B5CF6" style="animation-delay:0.53s"/><circle class="dot" cx="874" cy="16" r="2.2" fill="#FF006E" style="animation-delay:0.16s"/><circle class="dot" cx="131" cy="77" r="1.0" fill="#00E5FF" style="animation-delay:3.79s"/>
+<path class="w3" d="M0 186 q112.5 -34 225.0 0 t225.0 0 q112.5 -34 225.0 0 t225.0 0 q112.5 -34 225.0 0 t225.0 0 V240 H0 Z" fill="#8B5CF6" opacity=".35"/>
+<path class="w2" d="M0 196 q225.0 -26 450.0 0 t450.0 0 q225.0 -26 450.0 0 t450.0 0 V240 H0 Z" fill="#FF006E" opacity=".35"/>
+<path class="w1" d="M0 208 q112.5 -22 225.0 0 t225.0 0 q112.5 -22 225.0 0 t225.0 0 q112.5 -22 225.0 0 t225.0 0 V240 H0 Z" fill="#00E5FF" opacity=".45"/></g>
+<g class="in"><text x="450" y="98" class="" font-size="50" font-weight="800" text-anchor="middle" style="fill:url(#shine)" letter-spacing="1">BHANU PRATAP SHUKLA</text></g>
+<g class="in" style="animation-delay:0.40s"><text x="450" y="136" class="" font-size="19" font-weight="400" text-anchor="middle" >Backend Developer  |  AI  |  Computer Vision  |  Spatial Computing</text></g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Security Tools | Automation | Open Source">
+<title>Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Security Tools | Automation | Open Source</title>
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF006E"/></linearGradient></defs>
+<style>
+text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
+.muted { fill: #9DA7B3 }
+.in { animation: in .7s ease-out both }
+.edge { stroke-dasharray: 22 28; animation: edge 9s linear infinite }
+@keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+@keyframes edge { to { stroke-dashoffset: -100 } }
+
+@keyframes c0 { 0.0% { transform: scaleX(0); animation-timing-function: steps(45) }
+ 7.083% { transform: scaleX(1) } 13.333% { transform: scaleX(1); animation-timing-function: steps(45) } 16.25%, 100% { transform: scaleX(0) } }
+@keyframes k0 { 0.0% { transform: none; animation-timing-function: steps(45) }
+ 7.083% { transform: translateX(567.0px) } 13.333% { transform: translateX(567.0px); animation-timing-function: steps(45) } 16.25%, 100% { transform: none } }
+@keyframes v0 { 0% { opacity: 1 } 0.0% { opacity: 1 } 16.667%, 100% { opacity: 0 } }
+#r0 { transform-origin: 166.5px 0; animation: c0 24s linear infinite }
+#k0 { animation: k0 24s linear infinite }
+#g0 { opacity: 1; animation: v0 24s step-end infinite }
+@keyframes c1 { 0%, 16.667% { transform: scaleX(0); animation-timing-function: steps(45) }
+ 23.75% { transform: scaleX(1) } 30.0% { transform: scaleX(1); animation-timing-function: steps(45) } 32.917%, 100% { transform: scaleX(0) } }
+@keyframes k1 { 0%, 16.667% { transform: none; animation-timing-function: steps(45) }
+ 23.75% { transform: translateX(567.0px) } 30.0% { transform: translateX(567.0px); animation-timing-function: steps(45) } 32.917%, 100% { transform: none } }
+@keyframes v1 { 0% { opacity: 0 } 16.667% { opacity: 1 } 33.333%, 100% { opacity: 0 } }
+#r1 { transform-origin: 166.5px 0; animation: c1 24s linear infinite }
+#k1 { animation: k1 24s linear infinite }
+#g1 { opacity: 0; animation: v1 24s step-end infinite }
+@keyframes c2 { 0%, 33.333% { transform: scaleX(0); animation-timing-function: steps(44) }
+ 40.417% { transform: scaleX(1) } 46.667% { transform: scaleX(1); animation-timing-function: steps(44) } 49.583%, 100% { transform: scaleX(0) } }
+@keyframes k2 { 0%, 33.333% { transform: none; animation-timing-function: steps(44) }
+ 40.417% { transform: translateX(554.4px) } 46.667% { transform: translateX(554.4px); animation-timing-function: steps(44) } 49.583%, 100% { transform: none } }
+@keyframes v2 { 0% { opacity: 0 } 33.333% { opacity: 1 } 50.0%, 100% { opacity: 0 } }
+#r2 { transform-origin: 172.8px 0; animation: c2 24s linear infinite }
+#k2 { animation: k2 24s linear infinite }
+#g2 { opacity: 0; animation: v2 24s step-end infinite }
+@keyframes c3 { 0%, 50.0% { transform: scaleX(0); animation-timing-function: steps(54) }
+ 57.083% { transform: scaleX(1) } 63.333% { transform: scaleX(1); animation-timing-function: steps(54) } 66.25%, 100% { transform: scaleX(0) } }
+@keyframes k3 { 0%, 50.0% { transform: none; animation-timing-function: steps(54) }
+ 57.083% { transform: translateX(680.4px) } 63.333% { transform: translateX(680.4px); animation-timing-function: steps(54) } 66.25%, 100% { transform: none } }
+@keyframes v3 { 0% { opacity: 0 } 50.0% { opacity: 1 } 66.667%, 100% { opacity: 0 } }
+#r3 { transform-origin: 109.8px 0; animation: c3 24s linear infinite }
+#k3 { animation: k3 24s linear infinite }
+#g3 { opacity: 0; animation: v3 24s step-end infinite }
+@keyframes c4 { 0%, 66.667% { transform: scaleX(0); animation-timing-function: steps(33) }
+ 73.75% { transform: scaleX(1) } 80.0% { transform: scaleX(1); animation-timing-function: steps(33) } 82.917%, 100% { transform: scaleX(0) } }
+@keyframes k4 { 0%, 66.667% { transform: none; animation-timing-function: steps(33) }
+ 73.75% { transform: translateX(415.8px) } 80.0% { transform: translateX(415.8px); animation-timing-function: steps(33) } 82.917%, 100% { transform: none } }
+@keyframes v4 { 0% { opacity: 0 } 66.667% { opacity: 1 } 83.333%, 100% { opacity: 0 } }
+#r4 { transform-origin: 242.1px 0; animation: c4 24s linear infinite }
+#k4 { animation: k4 24s linear infinite }
+#g4 { opacity: 0; animation: v4 24s step-end infinite }
+@keyframes c5 { 0%, 83.333% { transform: scaleX(0); animation-timing-function: steps(41) }
+ 90.417% { transform: scaleX(1) } 96.667% { transform: scaleX(1); animation-timing-function: steps(41) } 99.583%, 100% { transform: scaleX(0) } }
+@keyframes k5 { 0%, 83.333% { transform: none; animation-timing-function: steps(41) }
+ 90.417% { transform: translateX(516.6px) } 96.667% { transform: translateX(516.6px); animation-timing-function: steps(41) } 99.583%, 100% { transform: none } }
+@keyframes v5 { 0% { opacity: 0 } 83.333% { opacity: 1 } 100.0%, 100% { opacity: 0 } }
+#r5 { transform-origin: 191.7px 0; animation: c5 24s linear infinite }
+#k5 { animation: k5 24s linear infinite }
+#g5 { opacity: 0; animation: v5 24s step-end infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+
+<rect width="900" height="56" rx="12" fill="#0D1117"/><clipPath id="p0"><rect id="r0" x="166.5" y="8" width="567.0" height="40"/></clipPath>
+<g id="g0"><g clip-path="url(#p0)"><text class="mono" x="166.5" y="35" font-size="21" font-weight="600" textLength="567.0" style="fill:#00E5FF">Backend Developer | Python | FastAPI | Django</text></g>
+<rect id="k0" x="169.5" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p1"><rect id="r1" x="166.5" y="8" width="567.0" height="40"/></clipPath>
+<g id="g1"><g clip-path="url(#p1)"><text class="mono" x="166.5" y="35" font-size="21" font-weight="600" textLength="567.0" style="fill:#00E5FF">Building RAG, LLM and Vector Database Systems</text></g>
+<rect id="k1" x="169.5" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p2"><rect id="r2" x="172.8" y="8" width="554.4" height="40"/></clipPath>
+<g id="g2"><g clip-path="url(#p2)"><text class="mono" x="172.8" y="35" font-size="21" font-weight="600" textLength="554.4" style="fill:#00E5FF">Computer Vision | OpenCV | Spatial Analytics</text></g>
+<rect id="k2" x="175.8" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p3"><rect id="r3" x="109.8" y="8" width="680.4" height="40"/></clipPath>
+<g id="g3"><g clip-path="url(#p3)"><text class="mono" x="109.8" y="35" font-size="21" font-weight="600" textLength="680.4" style="fill:#00E5FF">Geospatial Intelligence | Data Processing | Automation</text></g>
+<rect id="k3" x="112.8" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p4"><rect id="r4" x="242.1" y="8" width="415.8" height="40"/></clipPath>
+<g id="g4"><g clip-path="url(#p4)"><text class="mono" x="242.1" y="35" font-size="21" font-weight="600" textLength="415.8" style="fill:#00E5FF">AWS Cloud | CI/CD | Scalable APIs</text></g>
+<rect id="k4" x="245.1" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p5"><rect id="r5" x="191.7" y="8" width="516.6" height="40"/></clipPath>
+<g id="g5"><g clip-path="url(#p5)"><text class="mono" x="191.7" y="35" font-size="21" font-weight="600" textLength="516.6" style="fill:#00E5FF">Security Tools | Automation | Open Source</text></g>
+<rect id="k5" x="194.7" y="15" width="3" height="26" fill="#FF006E"/></g>
+</svg>
