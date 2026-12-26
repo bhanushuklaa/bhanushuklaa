@@ -1,14 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Security Tools | Automation | Open Source">
 <title>Backend Developer | Python | FastAPI | Django; Building RAG, LLM and Vector Database Systems; Computer Vision | OpenCV | Spatial Analytics; Geospatial Intelligence | Data Processing | Automation; AWS Cloud | CI/CD | Scalable APIs; Security Tools | Automation | Open Source</title>
-<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF006E"/></linearGradient></defs>
 <style>
 text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
 .muted { fill: #9DA7B3 }
-.in { animation: in .7s ease-out both }
-.edge { stroke-dasharray: 22 28; animation: edge 9s linear infinite }
-@keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
-@keyframes edge { to { stroke-dashoffset: -100 } }
+.in { animation: in .6s ease-out both }
+@keyframes in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
 
 @keyframes c0 { 0.0% { transform: scaleX(0); animation-timing-function: steps(45) }
  7.083% { transform: scaleX(1) } 13.333% { transform: scaleX(1); animation-timing-function: steps(45) } 16.25%, 100% { transform: scaleX(0) } }
@@ -61,17 +58,17 @@ text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6E
 @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 
-<rect width="900" height="56" rx="12" fill="#0D1117"/><clipPath id="p0"><rect id="r0" x="166.5" y="8" width="567.0" height="40"/></clipPath>
-<g id="g0"><g clip-path="url(#p0)"><text class="mono" x="166.5" y="35" font-size="21" font-weight="600" textLength="567.0" style="fill:#00E5FF">Backend Developer | Python | FastAPI | Django</text></g>
-<rect id="k0" x="169.5" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p1"><rect id="r1" x="166.5" y="8" width="567.0" height="40"/></clipPath>
-<g id="g1"><g clip-path="url(#p1)"><text class="mono" x="166.5" y="35" font-size="21" font-weight="600" textLength="567.0" style="fill:#00E5FF">Building RAG, LLM and Vector Database Systems</text></g>
-<rect id="k1" x="169.5" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p2"><rect id="r2" x="172.8" y="8" width="554.4" height="40"/></clipPath>
-<g id="g2"><g clip-path="url(#p2)"><text class="mono" x="172.8" y="35" font-size="21" font-weight="600" textLength="554.4" style="fill:#00E5FF">Computer Vision | OpenCV | Spatial Analytics</text></g>
-<rect id="k2" x="175.8" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p3"><rect id="r3" x="109.8" y="8" width="680.4" height="40"/></clipPath>
-<g id="g3"><g clip-path="url(#p3)"><text class="mono" x="109.8" y="35" font-size="21" font-weight="600" textLength="680.4" style="fill:#00E5FF">Geospatial Intelligence | Data Processing | Automation</text></g>
-<rect id="k3" x="112.8" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p4"><rect id="r4" x="242.1" y="8" width="415.8" height="40"/></clipPath>
-<g id="g4"><g clip-path="url(#p4)"><text class="mono" x="242.1" y="35" font-size="21" font-weight="600" textLength="415.8" style="fill:#00E5FF">AWS Cloud | CI/CD | Scalable APIs</text></g>
-<rect id="k4" x="245.1" y="15" width="3" height="26" fill="#FF006E"/></g><clipPath id="p5"><rect id="r5" x="191.7" y="8" width="516.6" height="40"/></clipPath>
-<g id="g5"><g clip-path="url(#p5)"><text class="mono" x="191.7" y="35" font-size="21" font-weight="600" textLength="516.6" style="fill:#00E5FF">Security Tools | Automation | Open Source</text></g>
-<rect id="k5" x="194.7" y="15" width="3" height="26" fill="#FF006E"/></g>
+<rect width="900" height="56" rx="10" fill="#0D1117"/><clipPath id="p0"><rect id="r0" x="166.5" y="8" width="567.0" height="40"/></clipPath>
+<g id="g0"><g clip-path="url(#p0)"><text class="mono" x="166.5" y="35" font-size="21" font-weight="600" textLength="567.0" style="fill:#58A6FF">Backend Developer | Python | FastAPI | Django</text></g>
+<rect id="k0" x="169.5" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p1"><rect id="r1" x="166.5" y="8" width="567.0" height="40"/></clipPath>
+<g id="g1"><g clip-path="url(#p1)"><text class="mono" x="166.5" y="35" font-size="21" font-weight="600" textLength="567.0" style="fill:#58A6FF">Building RAG, LLM and Vector Database Systems</text></g>
+<rect id="k1" x="169.5" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p2"><rect id="r2" x="172.8" y="8" width="554.4" height="40"/></clipPath>
+<g id="g2"><g clip-path="url(#p2)"><text class="mono" x="172.8" y="35" font-size="21" font-weight="600" textLength="554.4" style="fill:#58A6FF">Computer Vision | OpenCV | Spatial Analytics</text></g>
+<rect id="k2" x="175.8" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p3"><rect id="r3" x="109.8" y="8" width="680.4" height="40"/></clipPath>
+<g id="g3"><g clip-path="url(#p3)"><text class="mono" x="109.8" y="35" font-size="21" font-weight="600" textLength="680.4" style="fill:#58A6FF">Geospatial Intelligence | Data Processing | Automation</text></g>
+<rect id="k3" x="112.8" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p4"><rect id="r4" x="242.1" y="8" width="415.8" height="40"/></clipPath>
+<g id="g4"><g clip-path="url(#p4)"><text class="mono" x="242.1" y="35" font-size="21" font-weight="600" textLength="415.8" style="fill:#58A6FF">AWS Cloud | CI/CD | Scalable APIs</text></g>
+<rect id="k4" x="245.1" y="15" width="2" height="26" fill="#E6EDF3"/></g><clipPath id="p5"><rect id="r5" x="191.7" y="8" width="516.6" height="40"/></clipPath>
+<g id="g5"><g clip-path="url(#p5)"><text class="mono" x="191.7" y="35" font-size="21" font-weight="600" textLength="516.6" style="fill:#58A6FF">Security Tools | Automation | Open Source</text></g>
+<rect id="k5" x="194.7" y="15" width="2" height="26" fill="#E6EDF3"/></g>
 </svg>

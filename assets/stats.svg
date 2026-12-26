@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="GitHub statistics: Contributions 1,123, Commits 64, Pull requests 3, Issues 5, Public repos 2, Followers 14">
-<title>GitHub statistics: Contributions 1,123, Commits 64, Pull requests 3, Issues 5, Public repos 2, Followers 14</title>
-<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF006E"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="GitHub statistics: Total contributions 1,123, Total commits 64, Followers 14">
+<title>GitHub statistics: Total contributions 1,123, Total commits 64, Followers 14</title>
 <style>
 text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
 .muted { fill: #9DA7B3 }
-.in { animation: in .7s ease-out both }
-.edge { stroke-dasharray: 22 28; animation: edge 9s linear infinite }
-@keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
-@keyframes edge { to { stroke-dashoffset: -100 } }
+.in { animation: in .6s ease-out both }
+@keyframes in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
-<rect x="1" y="1" width="898" height="128" rx="14" fill="#0D1117" stroke="#30363D"/><rect class="edge" x="1" y="1" width="898" height="128" rx="14" fill="none" stroke="url(#accent)" stroke-width="2" pathLength="100"/>
-<g class="in" style="animation-delay:0.00s"><rect x="20.0" y="18" width="136.7" height="94" rx="10" fill="#161B22"/><text x="88.3" y="66" class="" font-size="33" font-weight="700" text-anchor="middle" >1,123</text><text x="88.3" y="94" class="muted" font-size="14" font-weight="400" text-anchor="middle" >Contributions</text></g><g class="in" style="animation-delay:0.12s"><rect x="164.7" y="18" width="136.7" height="94" rx="10" fill="#161B22"/><text x="233.0" y="66" class="" font-size="33" font-weight="700" text-anchor="middle" >64</text><text x="233.0" y="94" class="muted" font-size="14" font-weight="400" text-anchor="middle" >Commits</text></g><g class="in" style="animation-delay:0.24s"><rect x="309.3" y="18" width="136.7" height="94" rx="10" fill="#161B22"/><text x="377.7" y="66" class="" font-size="33" font-weight="700" text-anchor="middle" >3</text><text x="377.7" y="94" class="muted" font-size="14" font-weight="400" text-anchor="middle" >Pull requests</text></g><g class="in" style="animation-delay:0.36s"><rect x="454.0" y="18" width="136.7" height="94" rx="10" fill="#161B22"/><text x="522.3" y="66" class="" font-size="33" font-weight="700" text-anchor="middle" >5</text><text x="522.3" y="94" class="muted" font-size="14" font-weight="400" text-anchor="middle" >Issues</text></g><g class="in" style="animation-delay:0.48s"><rect x="598.7" y="18" width="136.7" height="94" rx="10" fill="#161B22"/><text x="667.0" y="66" class="" font-size="33" font-weight="700" text-anchor="middle" >2</text><text x="667.0" y="94" class="muted" font-size="14" font-weight="400" text-anchor="middle" >Public repos</text></g><g class="in" style="animation-delay:0.60s"><rect x="743.3" y="18" width="136.7" height="94" rx="10" fill="#161B22"/><text x="811.7" y="66" class="" font-size="33" font-weight="700" text-anchor="middle" >14</text><text x="811.7" y="94" class="muted" font-size="14" font-weight="400" text-anchor="middle" >Followers</text></g>
+<rect x=".5" y=".5" width="899" height="139" rx="10" fill="#0D1117" stroke="#30363D"/>
+<path d="M300 34V106M600 34V106" stroke="#30363D"/><g class="in" style="animation-delay:0.00s"><text x="150" y="74" class="" font-size="42" font-weight="700" text-anchor="middle" >1,123</text><text x="150" y="104" class="muted" font-size="15" font-weight="400" text-anchor="middle" >Total contributions</text></g><g class="in" style="animation-delay:0.10s"><text x="450" y="74" class="" font-size="42" font-weight="700" text-anchor="middle" >64</text><text x="450" y="104" class="muted" font-size="15" font-weight="400" text-anchor="middle" >Total commits</text></g><g class="in" style="animation-delay:0.20s"><text x="750" y="74" class="" font-size="42" font-weight="700" text-anchor="middle" >14</text><text x="750" y="104" class="muted" font-size="15" font-weight="400" text-anchor="middle" >Followers</text></g>
 </svg>

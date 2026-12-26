@@ -14,13 +14,13 @@
 <a href="https://www.linkedin.com/in/bhanushuklaa/"><img src="./assets/button-linkedin.svg" height="42" alt="LinkedIn"/></a>
 <a href="https://github.com/bhanushuklaa?tab=repositories"><img src="./assets/button-projects.svg" height="42" alt="Projects"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=bhanushuklaa&label=PROFILE+VIEWS&color=00c8ff&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=bhanushuklaa&label=PROFILE+VIEWS&color=30363d&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## `> SYSTEM_PROFILE`
+## Profile
 
 ```yaml
 name: Bhanu Pratap Shukla
@@ -47,21 +47,21 @@ mission:
 
 ---
 
-## `> ABOUT_ME`
+## About
 
-- 👨‍💻 Currently building applications using **FastAPI**, **Python**, **RAG**, and **LLMs**
-- 🧠 Working with **local AI models**, document intelligence, embeddings, and semantic search
-- 🗺️ Developing solutions for **spatial analytics**, **location-aware imagery**, and **visual data processing**
-- 👁️ Using **OpenCV** for image processing, detection, classification, and automation
-- ☁️ Deploying backend services using **AWS Lambda**, **S3**, **EC2**, **IAM**, **API Gateway**, and **CloudFront**
-- ⚙️ Building asynchronous APIs, automation pipelines, and scalable processing systems
-- 🔐 Exploring vulnerability assessment using **Nmap**, **OpenVAS**, and security automation
-- 🤝 Open to collaborating on **AI, backend, geospatial, and open-source projects**
-- 🚀 Motto: **Go beyond limitations and engineer solutions that create real impact**
+- Currently building applications using **FastAPI**, **Python**, **RAG**, and **LLMs**
+- Working with **local AI models**, document intelligence, embeddings, and semantic search
+- Developing solutions for **spatial analytics**, **location-aware imagery**, and **visual data processing**
+- Using **OpenCV** for image processing, detection, classification, and automation
+- Deploying backend services using **AWS Lambda**, **S3**, **EC2**, **IAM**, **API Gateway**, and **CloudFront**
+- Building asynchronous APIs, automation pipelines, and scalable processing systems
+- Exploring vulnerability assessment using **Nmap**, **OpenVAS**, and security automation
+- Open to collaborating on **AI, backend, geospatial, and open-source projects**
+- Motto: **Go beyond limitations and engineer solutions that create real impact**
 
 ---
 
-## `> CORE_TECHNOLOGY_MATRIX`
+## Core Technologies
 
 <div align="center">
 
@@ -71,7 +71,7 @@ mission:
 
 ---
 
-## `> LANGUAGES_AND_FRAMEWORKS`
+## Languages and Frameworks
 
 <div align="center">
 
@@ -81,7 +81,7 @@ mission:
 
 ---
 
-## `> AI_RAG_AND_COMPUTER_VISION`
+## AI, RAG and Computer Vision
 
 <div align="center">
 
@@ -91,7 +91,7 @@ mission:
 
 ---
 
-## `> GEOSPATIAL_AND_SPATIAL_TECHNOLOGY`
+## Geospatial Technology
 
 <div align="center">
 
@@ -101,7 +101,7 @@ mission:
 
 ---
 
-## `> CLOUD_DEVOPS_AND_DATABASES`
+## Cloud, DevOps and Databases
 
 <div align="center">
 
@@ -111,7 +111,7 @@ mission:
 
 ---
 
-## `> SECURITY_TOOLKIT`
+## Security
 
 <div align="center">
 
@@ -121,7 +121,7 @@ mission:
 
 ---
 
-## `> ENGINEERING_DOMAINS`
+## Engineering Domains
 
 <div align="center">
 
@@ -134,7 +134,7 @@ mission:
 
 ---
 
-## `> GITHUB_ANALYTICS`
+## GitHub Analytics
 
 <div align="center">
 
@@ -147,7 +147,7 @@ mission:
 
 ---
 
-## `> CONTRIBUTION_ACTIVITY`
+## Contribution Activity
 
 <div align="center">
 
@@ -157,7 +157,7 @@ mission:
 
 ---
 
-## `> FEATURED_PROJECT_AREAS`
+## Featured Project Areas
 
 <div align="center">
 
@@ -167,7 +167,7 @@ mission:
 
 ---
 
-## `> INITIALIZE_CONNECTION`
+## Connect
 
 <div align="center">
 

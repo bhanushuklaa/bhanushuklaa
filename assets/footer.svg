@@ -1,27 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Stay curious. Build intelligently. Engineer beyond limits.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Stay curious. Build intelligently. Engineer beyond limits.">
 <title>Stay curious. Build intelligently. Engineer beyond limits.</title>
-<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FF006E"/></linearGradient></defs>
 <style>
 text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #E6EDF3 }
 .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace }
 .muted { fill: #9DA7B3 }
-.in { animation: in .7s ease-out both }
-.edge { stroke-dasharray: 22 28; animation: edge 9s linear infinite }
-@keyframes in { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
-@keyframes edge { to { stroke-dashoffset: -100 } }
+.in { animation: in .6s ease-out both }
+@keyframes in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
 
-.w1 { animation: slide1 9s linear infinite } .w2 { animation: slide2 14s linear infinite }
-.w3 { animation: slide1 19s linear infinite reverse }
+.w1 { animation: slide1 24s linear infinite } .w2 { animation: slide2 40s linear infinite }
 @keyframes slide1 { to { transform: translateX(-450px) } }
 @keyframes slide2 { to { transform: translateX(-900px) } }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
 </style>
 
-<defs><clipPath id="round"><rect width="900" height="120" rx="16"/></clipPath></defs>
-<g clip-path="url(#round)"><rect width="900" height="120" fill="#0D1117"/>
-<path class="w3" d="M0 76 q112.5 -30 225.0 0 t225.0 0 q112.5 -30 225.0 0 t225.0 0 q112.5 -30 225.0 0 t225.0 0 V120 H0 Z" fill="#8B5CF6" opacity=".35"/>
-<path class="w2" d="M0 84 q225.0 -24 450.0 0 t450.0 0 q225.0 -24 450.0 0 t450.0 0 V120 H0 Z" fill="#FF006E" opacity=".35"/>
-<path class="w1" d="M0 94 q112.5 -18 225.0 0 t225.0 0 q112.5 -18 225.0 0 t225.0 0 q112.5 -18 225.0 0 t225.0 0 V120 H0 Z" fill="#00E5FF" opacity=".45"/></g>
-<text x="450" y="38" class="in" font-size="18" font-weight="600" text-anchor="middle" >Stay curious. Build intelligently. Engineer beyond limits.</text>
+<defs><clipPath id="round"><rect width="900" height="110" rx="10"/></clipPath></defs>
+<g clip-path="url(#round)"><rect width="900" height="110" fill="#0D1117"/><path class="w2" d="M0 80 q225.0 -18 450.0 0 t450.0 0 q225.0 -18 450.0 0 t450.0 0 V110 H0 Z" fill="#58A6FF" opacity=".12"/><path class="w1" d="M0 94 q112.5 -12 225.0 0 t225.0 0 q112.5 -12 225.0 0 t225.0 0 q112.5 -12 225.0 0 t225.0 0 V110 H0 Z" fill="#58A6FF" opacity=".18"/></g>
+<text x="450" y="44" class="muted" font-size="17" font-weight="400" text-anchor="middle" >Stay curious. Build intelligently. Engineer beyond limits.</text>
 </svg>

@@ -21,7 +21,8 @@ ICONS = json.loads((ROOT / "scripts" / "icons.json").read_text(encoding="utf-8")
 
 BG, PANEL, LINE = "#0D1117", "#161B22", "#30363D"
 INK, MUTED = "#E6EDF3", "#9DA7B3"
-CYAN, VIOLET, PINK, GREEN, AMBER = "#00E5FF", "#8B5CF6", "#FF006E", "#22C55E", "#FF9900"
+ACCENT = "#58A6FF"
+CYAN, VIOLET, PINK, GREEN, AMBER = "#39C5CF", "#A78BFA", "#F778BA", "#3FB950", "#E3A03C"
 # Categorical order for the language chart (checked for colour-blind separation).
 SERIES = ["#3987E5", "#D95926", "#199E70", "#C98500", "#D55181"]
 OTHER = "#6E7681"
@@ -61,8 +62,7 @@ def fetch(login: str) -> dict:
           followers { totalCount }
           contributionsCollection { contributionYears }
           repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
-            totalCount
-            nodes { stargazerCount languages(first: 20) { edges { size node { name } } } }
+            nodes { languages(first: 20) { edges { size node { name } } } }
           } } }""",
         {"login": login},
     )["user"]
@@ -72,7 +72,7 @@ def fetch(login: str) -> dict:
     years = sorted(user["contributionsCollection"]["contributionYears"])
     fields = " ".join(
         f"""y{y}: contributionsCollection(from: "{y}-01-01T00:00:00Z", to: "{y}-12-31T23:59:59Z") {{
-          totalCommitContributions totalPullRequestContributions totalIssueContributions
+          totalCommitContributions
           contributionCalendar {{ totalContributions
             weeks {{ contributionDays {{ date contributionCount }} }} }} }}"""
         for y in years
@@ -89,11 +89,7 @@ def fetch(login: str) -> dict:
 
     return {
         "followers": user["followers"]["totalCount"],
-        "repos": user["repositories"]["totalCount"],
-        "stars": sum(r["stargazerCount"] for r in user["repositories"]["nodes"]),
         "commits": sum(c["totalCommitContributions"] for c in by_year.values()),
-        "prs": sum(c["totalPullRequestContributions"] for c in by_year.values()),
-        "issues": sum(c["totalIssueContributions"] for c in by_year.values()),
         "languages": languages,
         "years": {y: by_year[f"y{y}"]["contributionCalendar"]["totalContributions"] for y in years},
         "days": {
@@ -123,22 +119,17 @@ def streaks(days: dict[str, int], today: date) -> tuple[tuple, tuple]:
 
 def svg(width: int, height: int, label: str, body: str, css: str = "", card: bool = True) -> str:
     frame = (
-        f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="14" fill="{BG}" stroke="{LINE}"/>'
-        f'<rect class="edge" x="1" y="1" width="{width-2}" height="{height-2}" rx="14" fill="none" '
-        f'stroke="url(#accent)" stroke-width="2" pathLength="100"/>'
+        f'<rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="10" fill="{BG}" stroke="{LINE}"/>'
         if card else ""
     )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">
 <title>{escape(label)}</title>
-<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{CYAN}"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="{PINK}"/></linearGradient></defs>
 <style>
 text {{ font-family: {SANS}; fill: {INK} }}
 .mono {{ font-family: {MONO} }}
 .muted {{ fill: {MUTED} }}
-.in {{ animation: in .7s ease-out both }}
-.edge {{ stroke-dasharray: 22 28; animation: edge 9s linear infinite }}
-@keyframes in {{ from {{ opacity: 0; transform: translateY(12px) }} to {{ opacity: 1; transform: none }} }}
-@keyframes edge {{ to {{ stroke-dashoffset: -100 }} }}
+.in {{ animation: in .6s ease-out both }}
+@keyframes in {{ from {{ opacity: 0; transform: translateY(6px) }} to {{ opacity: 1; transform: none }} }}
 {css}
 @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important }} }}
 </style>
@@ -174,42 +165,32 @@ def wave(y: int, amp: int, period: int, bottom: int) -> str:
 
 
 WAVE_CSS = """
-.w1 { animation: slide1 9s linear infinite } .w2 { animation: slide2 14s linear infinite }
-.w3 { animation: slide1 19s linear infinite reverse }
+.w1 { animation: slide1 24s linear infinite } .w2 { animation: slide2 40s linear infinite }
 @keyframes slide1 { to { transform: translateX(-450px) } }
 @keyframes slide2 { to { transform: translateX(-900px) } }
 """
 
 
+def waves(y: int, amp: int, bottom: int) -> str:
+    return (f'<path class="w2" d="{wave(y, amp, 900, bottom)}" fill="{ACCENT}" opacity=".12"/>'
+            f'<path class="w1" d="{wave(y + 14, amp * 2 // 3, 450, bottom)}" fill="{ACCENT}" opacity=".18"/>')
+
+
 def header() -> str:
-    dots = "".join(
-        f'<circle class="dot" cx="{(i*137)%880+10}" cy="{(i*61)%150+14}" r="{1+i%3*.6}" '
-        f'fill="{[CYAN, VIOLET, PINK][i%3]}" {delay(-(i*.37)%4)}/>' for i in range(34)
-    )
-    body = f"""<defs>
-<clipPath id="round"><rect width="900" height="240" rx="16"/></clipPath>
-<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" x2="900" y1="0" y2="0" spreadMethod="repeat">
-<stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="{CYAN}"/><stop offset=".65" stop-color="#B69CFF"/><stop offset="1" stop-color="#fff"/>
-<animateTransform attributeName="gradientTransform" type="translate" from="0" to="900" dur="7s" repeatCount="indefinite"/></linearGradient>
-</defs><g clip-path="url(#round)"><rect width="900" height="240" fill="{BG}"/>{dots}
-<path class="w3" d="{wave(186, 34, 450, 240)}" fill="{VIOLET}" opacity=".35"/>
-<path class="w2" d="{wave(196, 26, 900, 240)}" fill="{PINK}" opacity=".35"/>
-<path class="w1" d="{wave(208, 22, 450, 240)}" fill="{CYAN}" opacity=".45"/></g>
-<g class="in">{text(450, 98, "BHANU PRATAP SHUKLA", 50, anchor="middle", weight=800, extra='style="fill:url(#shine)" letter-spacing="1"')}</g>
-<g class="in" {delay(.4)}>{text(450, 136, "Backend Developer  |  AI  |  Computer Vision  |  Spatial Computing", 19, anchor="middle")}</g>"""
-    css = WAVE_CSS + """.dot { animation: twinkle 4s ease-in-out infinite }
-@keyframes twinkle { 50% { opacity: .15; transform: translateY(-7px) } }"""
-    return svg(900, 240, "Bhanu Pratap Shukla: Backend Developer, AI, Computer Vision, Spatial Computing", body, css, card=False)
+    body = f"""<defs><clipPath id="round"><rect width="900" height="220" rx="10"/></clipPath></defs>
+<g clip-path="url(#round)"><rect width="900" height="220" fill="{BG}"/>{waves(178, 22, 220)}</g>
+<g class="in">{text(450, 88, "Bhanu Pratap Shukla", 48, anchor="middle", weight=700)}</g>
+<rect class="rule" x="420" y="106" width="60" height="3" rx="1.5" fill="{ACCENT}"/>
+<g class="in" {delay(.25)}>{text(450, 142, "Backend Developer  |  AI  |  Computer Vision  |  Spatial Computing", 19, "muted", "middle")}</g>"""
+    css = WAVE_CSS + ".rule { transform-origin: 450px 0; animation: rule .8s .2s ease-out both } @keyframes rule { from { transform: scaleX(0) } }"
+    return svg(900, 220, "Bhanu Pratap Shukla: Backend Developer, AI, Computer Vision, Spatial Computing", body, css, card=False)
 
 
 def footer() -> str:
-    body = f"""<defs><clipPath id="round"><rect width="900" height="120" rx="16"/></clipPath></defs>
-<g clip-path="url(#round)"><rect width="900" height="120" fill="{BG}"/>
-<path class="w3" d="{wave(76, 30, 450, 120)}" fill="{VIOLET}" opacity=".35"/>
-<path class="w2" d="{wave(84, 24, 900, 120)}" fill="{PINK}" opacity=".35"/>
-<path class="w1" d="{wave(94, 18, 450, 120)}" fill="{CYAN}" opacity=".45"/></g>
-{text(450, 38, "Stay curious. Build intelligently. Engineer beyond limits.", 18, "in", "middle", 600)}"""
-    return svg(900, 120, "Stay curious. Build intelligently. Engineer beyond limits.", body, WAVE_CSS, card=False)
+    body = f"""<defs><clipPath id="round"><rect width="900" height="110" rx="10"/></clipPath></defs>
+<g clip-path="url(#round)"><rect width="900" height="110" fill="{BG}"/>{waves(80, 18, 110)}</g>
+{text(450, 44, "Stay curious. Build intelligently. Engineer beyond limits.", 17, "muted", "middle")}"""
+    return svg(900, 110, "Stay curious. Build intelligently. Engineer beyond limits.", body, WAVE_CSS, card=False)
 
 
 def typing() -> str:
@@ -238,29 +219,21 @@ def typing() -> str:
 #k{i} {{ animation: k{i} {total}s linear infinite }}
 #g{i} {{ opacity: {int(i == 0)}; animation: v{i} {total}s step-end infinite }}"""
         body += f"""<clipPath id="p{i}"><rect id="r{i}" x="{x:.1f}" y="8" width="{w:.1f}" height="40"/></clipPath>
-<g id="g{i}"><g clip-path="url(#p{i})"><text class="mono" x="{x:.1f}" y="35" font-size="21" font-weight="600" textLength="{w:.1f}" style="fill:{CYAN}">{escape(line)}</text></g>
-<rect id="k{i}" x="{x+3:.1f}" y="15" width="3" height="26" fill="{PINK}"/></g>"""
-    return svg(900, 56, "; ".join(lines), f'<rect width="900" height="56" rx="12" fill="{BG}"/>{body}', css, card=False)
+<g id="g{i}"><g clip-path="url(#p{i})"><text class="mono" x="{x:.1f}" y="35" font-size="21" font-weight="600" textLength="{w:.1f}" style="fill:{ACCENT}">{escape(line)}</text></g>
+<rect id="k{i}" x="{x+3:.1f}" y="15" width="2" height="26" fill="{INK}"/></g>"""
+    return svg(900, 56, "; ".join(lines), f'<rect width="900" height="56" rx="10" fill="{BG}"/>{body}', css, card=False)
 
 
 # ---------------------------------------------------------------- Data cards
 
 def stats_card(d: dict) -> str:
-    tiles = [
-        ("Contributions", sum(d["years"].values())), ("Commits", d["commits"]),
-        ("Pull requests", d["prs"]), ("Issues", d["issues"]),
-        ("Public repos", d["repos"]), ("Followers", d["followers"]),
-    ]
-    if d["stars"]:
-        tiles[4:5] = [("Public repos", d["repos"]), ("Stars", d["stars"])]
-    step = 868 / len(tiles)
-    body = ""
+    tiles = [("Total contributions", sum(d["years"].values())), ("Total commits", d["commits"]), ("Followers", d["followers"])]
+    body = f'<path d="M300 34V106M600 34V106" stroke="{LINE}"/>'
     for i, (label, value) in enumerate(tiles):
-        x = 16 + i * step
-        body += (f'<g class="in" {delay(i*.12)}><rect x="{x+4:.1f}" y="18" width="{step-8:.1f}" height="94" rx="10" fill="{PANEL}"/>'
-                 + text(f"{x+step/2:.1f}", 66, f"{value:,}", 33, anchor="middle", weight=700)
-                 + text(f"{x+step/2:.1f}", 94, label, 14, "muted", "middle") + "</g>")
-    return svg(900, 130, "GitHub statistics: " + ", ".join(f"{l} {v:,}" for l, v in tiles), body)
+        x = 150 + i * 300
+        body += (f'<g class="in" {delay(i*.1)}>' + text(x, 74, f"{value:,}", 42, anchor="middle", weight=700)
+                 + text(x, 104, label, 15, "muted", "middle") + "</g>")
+    return svg(900, 140, "GitHub statistics: " + ", ".join(f"{l} {v:,}" for l, v in tiles), body)
 
 
 def streak_card(d: dict, today: date) -> str:
@@ -282,15 +255,12 @@ def streak_card(d: dict, today: date) -> str:
         for i, (x, label, v, note) in enumerate(columns)
     )
     share = min(current[0] / longest[0], 1) * 100 if longest[0] else 0
-    arc = (f'<circle class="ring" cx="450" cy="74" r="46" fill="none" stroke="{CYAN}" stroke-width="6" stroke-linecap="round" '
+    arc = (f'<circle class="ring" cx="450" cy="74" r="46" fill="none" stroke="{ACCENT}" stroke-width="6" stroke-linecap="round" '
            f'pathLength="100" stroke-dasharray="{share:.1f} 100" transform="rotate(-90 450 74)"/>') if share else ""
     body += f"""<path d="M300 34V156M600 34V156" stroke="{LINE}"/>
-<circle class="pulse" cx="450" cy="74" r="46" fill="none" stroke="{CYAN}" stroke-width="2"/>
 <circle cx="450" cy="74" r="46" fill="none" stroke="{LINE}" stroke-width="6"/>{arc}
 <g class="in">{text(450, 87, current[0], 36, anchor="middle", weight=700)}{text(450, 148, "Current streak", 16, anchor="middle", weight=600)}{text(450, 170, span(current), 13, "muted", "middle")}</g>"""
-    css = f""".ring {{ animation: ring 1.6s ease-out both }} .pulse {{ opacity: 0; transform-origin: 450px 74px; animation: pulse 2.8s ease-out infinite }}
-@keyframes ring {{ from {{ stroke-dasharray: 0 100 }} }}
-@keyframes pulse {{ from {{ opacity: .6; transform: scale(1) }} to {{ opacity: 0; transform: scale(1.35) }} }}"""
+    css = ".ring { animation: ring 1.2s ease-out both } @keyframes ring { from { stroke-dasharray: 0 100 } }"
     return svg(900, 188, f"Current streak {current[0]} days, longest streak {longest[0]} days, {len(active)} active days", body, css)
 
 
@@ -344,21 +314,18 @@ def activity_card(d: dict, today: date) -> str:
     for i, (start, _) in enumerate(weeks):
         if i and start.month != weeks[i - 1][0].month and i < 50:
             body += text(f"{points[i][0]:.1f}", 258, f"{start:%b}", 12, "muted", "middle")
-    body += f"""<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity=".4"/><stop offset="1" stop-color="{CYAN}" stop-opacity="0"/></linearGradient></defs>
+    body += f"""<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{ACCENT}" stop-opacity=".3"/><stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></linearGradient></defs>
 <path class="area" d="{line} L{right} {base} L{left} {base}Z" fill="url(#fill)"/>
-<path class="line" d="{line}" fill="none" stroke="{CYAN}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/>"""
+<path class="line" d="{line}" fill="none" stroke="{ACCENT}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/>"""
     if peak:
         i = max(range(52), key=lambda n: weeks[n][1])
         x, y = points[i]
         anchor = "end" if x > 700 else "start"
         label = f"{peak} in the week of {weeks[i][0]:%b} {weeks[i][0].day}"
-        body += (f'<circle class="ping" cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{CYAN}" style="transform-origin:{x:.1f}px {y:.1f}px"/>'
-                 f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{CYAN}" stroke="{BG}" stroke-width="2"/>'
+        body += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{ACCENT}" stroke="{BG}" stroke-width="2"/>'
                  + text(f"{x + (-12 if anchor == 'end' else 12):.1f}", f"{y-8:.1f}", label, 13, "in", anchor, 600))
-    css = """.line { stroke-dasharray: 1; animation: draw 3s ease-in-out both } .area { animation: fade 1.2s 2s ease-out both }
-.ping { opacity: 0; animation: ping 2.4s ease-out infinite }
-@keyframes draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } } @keyframes fade { from { opacity: 0 } }
-@keyframes ping { from { opacity: .7; transform: scale(1) } to { opacity: 0; transform: scale(3.4) } }"""
+    css = """.line { stroke-dasharray: 1; animation: draw 2s ease-in-out both } .area { animation: fade .8s 1.5s ease-out both }
+@keyframes draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } } @keyframes fade { from { opacity: 0 } }"""
     return svg(900, 276, f"Weekly contributions over the last 12 months, {sum(v for _, v in weeks):,} in total", body, css)
 
 
@@ -421,40 +388,34 @@ def stack_card(title: str, chips: list) -> str:
         x, y = 450 - width / 2, 20 + r * 50
         for label, name, color, w in row:
             mark = icon(name, x + 14, y + 11, 18, color) if name else f'<circle cx="{x+23:.1f}" cy="{y+20}" r="5" fill="{color}"/>'
-            body += (f'<g class="in" {delay(n*.07)}><rect class="chip" x="{x:.1f}" y="{y}" width="{w:.1f}" height="40" rx="9" fill="{PANEL}" '
-                     f'stroke="{color}" {delay(n*.35)}/>{mark}'
+            body += (f'<g class="in" {delay(n*.04)}><rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="40" rx="8" fill="{PANEL}" '
+                     f'stroke="{LINE}"/>{mark}'
                      f'<text class="mono" x="{x+40:.1f}" y="{y+25}" font-size="{size}" textLength="{len(label)*char:.1f}">{escape(label)}</text></g>')
             x, n = x + w + gap, n + 1
-    css = f""".chip {{ stroke-opacity: .35; animation: glow {max(n*.35, 3):.2f}s ease-in-out infinite }}
-@keyframes glow {{ 0%, 30%, 100% {{ stroke-opacity: .35; stroke-width: 1 }} 12% {{ stroke-opacity: 1; stroke-width: 2.5 }} }}"""
-    return svg(900, 30 + len(rows) * 50, f"{title}: " + ", ".join(c[0] for c in chips), body, css)
+    return svg(900, 30 + len(rows) * 50, f"{title}: " + ", ".join(c[0] for c in chips), body)
 
 
 def core_card() -> str:
     items = [("OpenCV", "opencv", "#8F7BFF"), ("AWS Cloud", "amazonaws", AMBER), ("Georeferencing", "openstreetmap", "#38A3E0"),
              ("Spatial", "googleearth", CYAN), ("RAG", "elasticsearch", GREEN), ("LLM", "ollama", INK), ("Vector DB", None, PINK)]
     strip = ""
-    for i in range(14):
-        label, name, color = items[i % 7]
-        x = 6 + i * 128
+    for i, (label, name, color) in enumerate(items):
+        x = 8 + i * 128
         # Simple Icons has no vector database mark, so draw a database cylinder.
         mark = icon(name, x + 38, 34, 40, color) if name else (
             f'<g fill="none" stroke="{color}" stroke-width="3"><ellipse cx="{x+58}" cy="41" rx="17" ry="6"/>'
             f'<path d="M{x+41} 41v26c0 8 34 8 34 0v-26M{x+41} 54c0 8 34 8 34 0"/></g>')
-        strip += f'<rect x="{x}" y="16" width="116" height="104" rx="12" fill="{PANEL}" stroke="{LINE}"/>{mark}' + text(x + 58, 104, label, 14, anchor="middle", weight=600)
-    body = f'<defs><clipPath id="view"><rect x="3" y="3" width="894" height="130" rx="12"/></clipPath></defs><g clip-path="url(#view)"><g class="strip">{strip}</g></g>'
-    css = ".strip { animation: strip 26s linear infinite } @keyframes strip { to { transform: translateX(-896px) } }"
-    return svg(900, 136, "Core technology: OpenCV, AWS Cloud, Georeferencing, Spatial Computing, RAG, LLM, Vector DB", body, css)
+        strip += f'<g class="in" {delay(i*.07)}><rect x="{x}" y="16" width="116" height="104" rx="8" fill="{PANEL}" stroke="{LINE}"/>{mark}' + text(x + 58, 104, label, 14, anchor="middle", weight=600) + "</g>"
+    return svg(900, 136, "Core technology: OpenCV, AWS Cloud, Georeferencing, Spatial Computing, RAG, LLM, Vector DB", strip)
 
 
 def domain_card(title: str, color: str, items: list[str]) -> str:
     body = text(24, 40, title, 19, weight=700) + f'<rect class="rule" x="24" y="54" width="392" height="2" fill="{color}"/>'
     for i, item in enumerate(items):
         y = 84 + i * 28
-        body += (f'<g class="in" {delay(.2+i*.1)}><rect class="tick" x="26" y="{y-9}" width="8" height="8" rx="2" fill="{color}" {delay(i*.4)}/>'
+        body += (f'<g class="in" {delay(.15+i*.06)}><rect x="26" y="{y-8}" width="6" height="6" rx="1.5" fill="{color}"/>'
                  + text(46, y, item, 15) + "</g>")
-    css = """.rule { transform-origin: 24px 0; animation: rule 1s ease-out both } @keyframes rule { from { transform: scaleX(0) } }
-.tick { transform-box: fill-box; transform-origin: center; animation: tick 2.8s ease-in-out infinite } @keyframes tick { 0%, 40%, 100% { transform: none } 20% { transform: rotate(90deg) scale(1.5) } }"""
+    css = ".rule { transform-origin: 24px 0; animation: rule .8s ease-out both } @keyframes rule { from { transform: scaleX(0) } }"
     return svg(440, 278, f"{title}: " + ", ".join(items), body, css)
 
 
@@ -464,21 +425,17 @@ def projects_card() -> str:
     body = ""
     for i, (title, note, color) in enumerate(areas):
         x = 18 + i * 217
-        body += (f'<g class="in" {delay(i*.15)}><g class="float" {delay(-i*.9)}><rect x="{x}" y="22" width="207" height="86" rx="10" fill="{PANEL}"/>'
+        body += (f'<g class="in" {delay(i*.15)}><rect x="{x}" y="22" width="207" height="86" rx="10" fill="{PANEL}"/>'
                  f'<rect x="{x}" y="36" width="4" height="58" rx="2" fill="{color}"/>'
-                 + text(x + 22, 60, title, 18, weight=700) + text(x + 22, 86, note, 14, "muted") + "</g></g>")
-    css = ".float { animation: float 4s ease-in-out infinite } @keyframes float { 50% { transform: translateY(-5px) } }"
-    return svg(900, 128, "Project areas: " + ", ".join(f"{t} ({n})" for t, n, _ in areas), body, css)
+                 + text(x + 22, 60, title, 18, weight=700) + text(x + 22, 86, note, 14, "muted") + "</g>")
+    return svg(900, 128, "Project areas: " + ", ".join(f"{t} ({n})" for t, n, _ in areas), body)
 
 
 def button(label: str, name: str, color: str) -> str:
     w = round(len(label) * 9.03 + 64)
-    body = f"""<defs><clipPath id="b"><rect width="{w}" height="42" rx="10"/></clipPath></defs>
-<g clip-path="url(#b)"><rect width="{w}" height="42" fill="{PANEL}"/><path class="sheen" d="M-60 0h34l-14 42h-34z" fill="#fff" opacity=".16"/></g>
-<rect x="1" y="1" width="{w-2}" height="40" rx="9" fill="none" stroke="{color}" stroke-width="1.5"/>{icon(name, 16, 12, 18, color)}
+    body = f"""<rect x=".5" y=".5" width="{w-1}" height="41" rx="8" fill="{PANEL}" stroke="{LINE}"/>{icon(name, 16, 12, 18, color)}
 <text class="mono" x="44" y="26" font-size="15" font-weight="600" textLength="{len(label)*9.03:.1f}">{escape(label)}</text>"""
-    css = f".sheen {{ animation: sheen 4s ease-in-out infinite }} @keyframes sheen {{ 0%, 40% {{ transform: none }} 80%, 100% {{ transform: translateX({w+120}px) }} }}"
-    return svg(w, 42, label, body, css, card=False)
+    return svg(w, 42, label, body, card=False)
 
 
 # ---------------------------------------------------------------- Entry point
